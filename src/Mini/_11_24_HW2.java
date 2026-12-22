@@ -1,4 +1,16 @@
 package Mini;
+/*
+Kullanıcıdan bir metin ve sayım tercihini (1 = sesli harfler, 0 = sessiz harfler) alan ve yalnızca harf karakterlerini dikkate alarak ilgili sayımı yapan bir
+Java programı yazınız.
+
+isVowel(char c) metodu, verilen karakterin büyük/küçük harf fark etmeksizin sesli harf olup olmadığını döndürmelidir (a, e, ı, i, o, ö, u, ü).
+
+countX(String word, boolean type) metodu, metindeki harf olmayan karakterleri (Character.isLetter(c)) atlamalı; type true ise sesli harf, false ise sessiz harf
+ sayısını döndürmelidir.
+
+main metodunda Scanner ile satırı okuyup seçime göre sonucu ekrana yazdırınız.
+ */
+
 import java.util.Scanner;
 public class _11_24_HW2 {
     public static boolean isVowel (char c){

@@ -1,5 +1,16 @@
 package Mini;
 
+/*
+Askeri Saat / Süre Toplama (HH:MM + dk)
+Bir başlangıç saati ("23:45" gibi 24 saatlik format) ve eklenecek dakika (int addMinutes = 90, negatif olmasın veya ekstra bonus olarak çok büyük bir sayı
+verilsin, örn. 1500 dk) al.
+
+Yeni saati yine "HH:MM" formatında döndür ("23:45" + 90 -> "01:15").
+
+Kural: LocalTime gibi hazır tarih/saat kütüphanesi yasak. split/substring, % (mod), / ve tek haneli çıktıda başına 0 ekleme (String.format("%02d:%02d", ...)
+veya manuel) kullan.
+ */
+
 import java.util.Scanner;
 
 public class _22_12_HW_1 {
